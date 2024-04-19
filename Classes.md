@@ -132,12 +132,12 @@ To initialise a DataManager instance, you need to provide the following paramete
 
 Pushes an object to the appropriate endpoint.
 
-#### Parameters:
+*Parameters*:
 
 * **obj** 
     * Object to be pushed.
 
-#### Raises:
+*Raises*:
 
 * ValueError: If the object type is not supported for pushing.
 
@@ -151,13 +151,13 @@ Creates a new Record and adds it to the DataManager's Records dictionary. Return
 
  
 
-#### Parameters:
+*Parameters*:
 
 * **bucket_id** *str* : ID of the bucket to which the record belongs.
 
 * **schema_type** *str*: Type of schema for the record.
 
-#### Returns:
+*Returns*:
 
 * Record: The created Record object with missing fields for database pushing.
 
@@ -171,7 +171,7 @@ Creates a new Field and adds it to the DataManager's Fields dictionary. Returns 
 
  
 
-#### Parameters:
+*Parameters*:
 
 * **record_id** *str* : ID of the record to which the field belongs 
 
@@ -181,7 +181,7 @@ Creates a new Field and adds it to the DataManager's Fields dictionary. Returns 
 
 * **options** *dict*, optional: Additional options for the field.
 
-#### Returns:
+*Returns*:
 
 * Field: The created Field object with missing fields for database pushing.
 
@@ -195,7 +195,7 @@ Populates new Bucket, Record, and Field instances based on API request. It fetch
 
  
 
-#### Usage
+### Usage
 
 * Initialise a `DataManager()` instance with appropriate parameters.
 
@@ -207,10 +207,10 @@ Populates new Bucket, Record, and Field instances based on API request. It fetch
 
  
 
-### Bucket
+## Bucket
 --- 
 
-#### Definition
+### Definition
 
 `class Bucket(AbstractBucket)`
 
@@ -219,7 +219,7 @@ Represents a bucket object for storing entity-related data.
 <img width="900" alt="Bucket Hierarchy" src="https://github.com/FragmentScreen/fandango-aria-plugin/assets/164496776/edca6bb1-5912-4659-8566-6e930f24c55f">
  
 
-#### Requirements
+### Requirements
 
 The following arguments are needed to create a Bucket class instance. This will be enforced by it’s abstract class AbstractBucket:
 
@@ -235,7 +235,7 @@ Remaining properties are generated automatically once pushed to the database.
 
  
 
-#### Attributes :
+### Attributes :
 
 * **entity_id** : *int* 
 
@@ -267,7 +267,7 @@ Remaining properties are generated automatically once pushed to the database.
 
  
 
-#### Methods
+### Methods
 
 **` __init__(self, entity_id: int, entity_type: str, embargo_date: str, **kwargs)`**
 
@@ -281,9 +281,9 @@ Remaining properties are generated automatically once pushed to the database.
 
  
 
-### Record
+## Record
 ---
-#### Definition
+### Definition
 
 `class Record(AbstractRecord)`
 
@@ -293,7 +293,7 @@ Represents a Record object for storing (second-tiered) entity-related data.
 
 
 
-#### Requirements
+### Requirements
 The following arguments are needed to create a Record class instance. This will be enforced by it’s abstract class AbstractRecord:
 
 * **bucket_id** : _str_
@@ -308,7 +308,7 @@ Remaining properties will be generated once pushed to the database
 
  
 
-#### Attributes:
+### Attributes:
 
 * **bucket_id** : _str_
     * Unique identifier for the bucket associated with the record.
@@ -328,7 +328,7 @@ Remaining properties will be generated once pushed to the database
 * **updated** : _str_, optional
     * Timestamp indicating when the record was last updated.
 
-#### Methods:
+### Methods:
 
 **`init(self, bucket_id: str, schema: str)`**
 
@@ -341,10 +341,10 @@ Initialises a Record object with the provided parameters.
 * Generally used after pull from database
  
 
-### Field
+## Field
 ---
 
-#### Definition
+### Definition
 
 `class Field(AbstractField)`
 
@@ -353,7 +353,7 @@ Represents a Field object for storing (third-tiered) entity-related data.
 
 <img width="900" alt="Field Hierarchy" src="https://github.com/FragmentScreen/fandango-aria-plugin/assets/164496776/103c9acc-6dd4-4bf4-b758-7ec598411d65">
 
-#### Requirements
+### Requirements
 The following arguments are needed to create a Field class instance. This will be enforced by its abstract class AbstractField:
 
 * **record_id** : _str_ 
@@ -378,7 +378,7 @@ The following arguments are needed to create a Field class instance. This will b
 
     *  Optional Order of the field (default is 0).
 
-#### Methods:
+### Methods:
 
 **`init(self, record_id: str, field_type: str, content: str, options: dict = None, order: int = 0, **kwargs)`**
 
@@ -390,14 +390,14 @@ Populates optional attributes of the Field object from a data dictionary post da
 
  
 
-### CLI
+## CLI
 ---
 
-#### Overview:
+### Overview:
 
 DataManagerCLI is a command-line interface (CLI) extension of the `DataManager()` class. It offers a user-friendly terminal interface for managing entity data, including Buckets, Records, and Fields. This documentation provides detailed information on the DataManagerCLI class and its methods to assist users in effectively utilising its functionalities.
 
-#### Initialisation
+### Initialisation
 
 To initialise a DataManagerCLI instance, you need to provide the following parameters:
 
@@ -409,7 +409,7 @@ To initialise a DataManagerCLI instance, you need to provide the following param
 
 * **populate** _bool_: Flag indicating whether to populate data upon initialisation.
 
-#### Methods:
+### Methods:
 
 **`menu()`**
 
@@ -443,7 +443,7 @@ Allows the user to select a Record associated with a specific `Bucket`. It prese
 
 Prints data (Buckets, Records, or Fields) in a user-friendly format. It displays the selected data in a structured manner for easy understanding.
 
-#### Usage Tips
+### Usage Tips
 
 * Start by using the `menu()` method to navigate through available actions.
 
