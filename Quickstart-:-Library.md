@@ -13,7 +13,7 @@ For the library, the Quickstart will cover:
 
  
 
-### Creating a DataManager() Instance
+### Creating a `DataManager()` Instance
  
 
 *With Bucket/Record/Field Population*
