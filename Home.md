@@ -1,5 +1,5 @@
 
-# FandanGO-aria Documentation.
+# fandanGO-aria Documentation.
 
  
 ## Introduction 
