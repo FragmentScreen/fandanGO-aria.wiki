@@ -14,7 +14,7 @@ User interaction will mainly be with the `EntityManager()` and `DataManager()` c
 
 ## Authentication
 
-Authentication for making requests to ARIA APIs is currently handled by tokens. Tokens are retrieved by calling the login method in the `AriaClient()` class. Alternatively, for CLI users, token retrieval is done through the command `fandango login`.
+Authentication for making requests to ARIA APIs is currently handled by tokens. Tokens are retrieved by calling the login method in the `AriaClient()` class. Alternatively, for CLI users, token retrieval is done through the command `goaria login`.
 
 ## Token Retrieval
 
