@@ -20,7 +20,7 @@ For the library, the Quickstart will cover:
 
 
 ```
-from fandango import AriaClient
+from fGOaria import AriaClient
 
 new_client = AriaClient()
 
@@ -34,7 +34,7 @@ print(data_manager.buckets) # If buckets are available, buckets will be stored i
 
 
 ```
-from fandango import AriaClient
+from fGOaria import AriaClient
 
 new_client = AriaClient()
 
@@ -49,7 +49,7 @@ data_manager = new_client.new_data_manager(2, 'visit')
 
 
 ```
-from fandango import AriaClient
+from fGOaria import AriaClient
 
 new_client = AriaClient()
 
@@ -62,7 +62,7 @@ data_manager.create_bucket('19-02-1997') # entity id and type will auto-populate
 
 
 ```
-from fandango import AriaClient, Bucket
+from fGOaria import AriaClient, Bucket
 
 new_client = AriaClient()
 
@@ -77,7 +77,7 @@ data_manager.push(new_bucket)
 ### Creating a Record 💾
 
 ```
-from fandango import AriaClient, Record
+from fGOaria import AriaClient, Record
 
 new_client = AriaClient()
 
@@ -93,7 +93,7 @@ record = data_manager.create_record(bucket.id, 'TestSchema')
 
 
 ```
-from fandango import AriaClient, Field
+from fGOaria import AriaClient, Field
 
 new_client = AriaClient()
 data_manager = new_client.new_data_manager(2, 'visit')
