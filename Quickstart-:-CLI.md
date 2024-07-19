@@ -2,37 +2,40 @@
 
 ## Overview
 
-This guide will cover the basics for the FandanGO ARIA plugin CLI tool.
+This guide will cover the basics for the fandanGO-aria CLI tool.
+
+The base command for all things fandanGO-aria is `goaria`
 
  
 
 ### Commands Glance
-* `fandango`
+* `goaria`
 
-* `fandango login`
+* `goaria login`
 
-* `fandango create-bucket`
+* `goaria create-bucket`
 
-* `fandango create-record`
+* `goaria create-record`
 
-* `fandango create-field`
+* `goaria create-field`
 
-* `fandango list-buckets`
+* `goaria list-buckets`
 
-* `fandango list-records`
+* `goaria list-records`
 
-* `fandango list-fields`
+* `goaria list-fields`
 
 ### Login
 
-`fandango login`
+`goaria login`
 
-The user will be prompted to enter a username and password.
+The user will be prompted to enter a username and password. If a username and/or password have been supplied in the `.env` configuration file, this presence will be reflected on the command line and the user will be given the option to use this config instead by simply pressing `Enter`
+
+<img width="450" alt="Screenshot 2024-07-19 at 13 23 21" src="https://github.com/user-attachments/assets/a5d62b07-197d-4fc7-ab5c-9a5f51639281">
 
 Upon login, a token will attempted to be stored on the users device.
 
- 
-<img width="450" alt="Logging in, CLI" src="https://github.com/FragmentScreen/fandango-aria-plugin/assets/164496776/b05bd379-1d66-4f35-b7d1-9c6fa2107477">
+<img width="450" alt="Logging in, CLI" src="https://github.com/user-attachments/assets/eda78a5c-a909-4fc8-b04c-9e7db6483103">
  
 
 ### Creating a `DataManager()` Instance
@@ -41,4 +44,5 @@ Upon login, a token will attempted to be stored on the users device.
 Creating a `DataManager()` instance is done automatically when performing CLI commands. The user will be prompted (on each data-interacting command) to enter an `entity_id` and `entity_type`, which will create the instance.
 
  
-<img width="450" alt="New datamanager CLI" src="https://github.com/FragmentScreen/fandango-aria-plugin/assets/164496776/5d98fd77-be4a-43e3-bcaa-4086ef923907">
+<img width="450" alt="New datamanager CLI" src="https://github.com/user-attachments/assets/dff5f570-1548-4662-b320-9feca21b12f6">
+
