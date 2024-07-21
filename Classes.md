@@ -4,7 +4,7 @@
 
 ### Overview
 
-`AriaClient()` is the entry point for the ARIA plugin for FandanGO.
+`AriaClient()` is the entry point for fandanGO-aria
 
 
 This class, and its methods, is used for the following: 
