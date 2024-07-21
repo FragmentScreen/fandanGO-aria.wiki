@@ -119,11 +119,11 @@ To initialise a DataManager instance, you need to provide the following paramete
  
    Creates a new Bucket and adds it to the DataManager's Buckets dictionary. Returns the missing fields from the Bucket class required for database pushing and further population.
 
-   **Parameters**:
+   **Parameters**
 
    * **embargo** *str* `<dd/mm/yyyy>` : Embargo status for the bucket.
 
-   **Returns**:
+   **Returns**
 
    * Bucket : The created Bucket object with missing fields for database pushing.
 
@@ -132,12 +132,12 @@ To initialise a DataManager instance, you need to provide the following paramete
 
 Pushes an object to the appropriate endpoint.
 
-*Parameters*:
+*Parameters*
 
 * **obj** 
     * Object to be pushed.
 
-*Raises*:
+*Raises*
 
 * ValueError: If the object type is not supported for pushing.
 
@@ -151,13 +151,13 @@ Creates a new Record and adds it to the DataManager's Records dictionary. Return
 
  
 
-*Parameters*:
+*Parameters*
 
 * **bucket_id** *str* : ID of the bucket to which the record belongs.
 
 * **schema_type** *str*: Type of schema for the record.
 
-*Returns*:
+*Returns*
 
 * Record: The created Record object with missing fields for database pushing.
 
@@ -171,7 +171,7 @@ Creates a new Field and adds it to the DataManager's Fields dictionary. Returns 
 
  
 
-*Parameters*:
+*Parameters*
 
 * **record_id** *str* : ID of the record to which the field belongs 
 
@@ -181,7 +181,7 @@ Creates a new Field and adds it to the DataManager's Fields dictionary. Returns 
 
 * **options** *dict*, optional: Additional options for the field.
 
-*Returns*:
+*Returns*
 
 * Field: The created Field object with missing fields for database pushing.
 
@@ -235,7 +235,7 @@ Remaining properties are generated automatically once pushed to the database.
 
  
 
-### Attributes :
+### Attributes 
 
 * **entity_id** : *int* 
 
@@ -308,7 +308,7 @@ Remaining properties will be generated once pushed to the database
 
  
 
-### Attributes:
+### Attributes
 
 * **bucket_id** : _str_
     * Unique identifier for the bucket associated with the record.
@@ -328,7 +328,7 @@ Remaining properties will be generated once pushed to the database
 * **updated** : _str_, optional
     * Timestamp indicating when the record was last updated.
 
-### Methods:
+### Methods
 
 **`init(self, bucket_id: str, schema: str)`**
 
@@ -378,7 +378,7 @@ The following arguments are needed to create a Field class instance. This will b
 
     *  Optional Order of the field (default is 0).
 
-### Methods:
+### Methods
 
 **`init(self, record_id: str, field_type: str, content: str, options: dict = None, order: int = 0, **kwargs)`**
 
@@ -393,7 +393,7 @@ Populates optional attributes of the Field object from a data dictionary post da
 ## CLI
 ---
 
-### Overview:
+### Overview
 
 DataManagerCLI is a command-line interface (CLI) extension of the `DataManager()` class. It offers a user-friendly terminal interface for managing entity data, including Buckets, Records, and Fields. This documentation provides detailed information on the DataManagerCLI class and its methods to assist users in effectively utilising its functionalities.
 
@@ -409,7 +409,7 @@ To initialise a DataManagerCLI instance, you need to provide the following param
 
 * **populate** _bool_: Flag indicating whether to populate data upon initialisation.
 
-### Methods:
+### Methods
 
 **`menu()`**
 
